@@ -1,0 +1,23 @@
+{
+ "esquema": 1,
+ "fecha_boletin": "2026-11-30",
+ "sha256": "0b3bf593c0b3344c9623eab0e740bcb43fb4d5a7c009efea19df518b52ea46ac",
+ "generado_utc": "2026-12-01T07:55:34Z",
+ "total": 1,
+ "rechazados": [
+  {
+   "producto": "Manga grande Tommy",
+   "unidad": "Caja plástica (17 kg)",
+   "valores": {
+    "minimo": "19,000.00",
+    "maximo": "22,000.00",
+    "moda": "20,000.00",
+    "promedio": "20,000.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  }
+ ]
+}

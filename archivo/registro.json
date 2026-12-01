@@ -713,5 +713,18 @@
   "rechazados": 1,
   "formato_numerico": "1,000.00",
   "error": null
+ },
+ {
+  "fecha": "2026-11-30",
+  "sha256": "0b3bf593c0b3344c9623eab0e740bcb43fb4d5a7c009efea19df518b52ea46ac",
+  "archivo": "archivo/boletines/2026/2026-11-30_0b3bf593c0b3.pdf",
+  "nombre_original": "SIMM-Boletin de Precios PIMA-Plaza 2026-11-30.pdf",
+  "url_lista": "https://bpm.pima.go.cr/AccessDoc.aspx?Us9MxE9rVjsZ2k3BPhjeOwVygUGyrrE2TppEsIwQSHM8mxuUchsYVB7wpQfZL5UZ",
+  "descargado_utc": "2026-12-01T07:55:34Z",
+  "estado": "procesado",
+  "registros": 55,
+  "rechazados": 1,
+  "formato_numerico": "1,000.00",
+  "error": null
  }
 ]
