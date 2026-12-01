@@ -3,9 +3,9 @@
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
  "estado": "ok",
- "mensaje": "Boletines nuevos: 2026-11-30",
- "ultimo_intento_utc": "2026-12-01T07:55:34Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-01T07:55:34Z",
+ "mensaje": "Sin boletines nuevos; los datos están al día.",
+ "ultimo_intento_utc": "2026-12-01T09:35:55Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-01T09:35:55Z",
  "fecha_boletin": "2026-11-30",
  "registros": 55,
  "rechazados": 1,
@@ -17,11 +17,6 @@
   "2026-11"
  ],
  "historial": [
-  {
-   "utc": "2026-11-21T01:45:31Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-11-21T04:17:23Z",
    "estado": "ok",
@@ -166,6 +161,11 @@
    "utc": "2026-12-01T07:55:34Z",
    "estado": "ok",
    "mensaje": "Boletines nuevos: 2026-11-30"
+  },
+  {
+   "utc": "2026-12-01T09:35:55Z",
+   "estado": "ok",
+   "mensaje": "Sin boletines nuevos; los datos están al día."
   }
  ],
  "fuentes": {
@@ -174,8 +174,8 @@
    "frecuencia": "semanal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-01T07:55:46Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-01T07:55:46Z",
+   "ultimo_intento_utc": "2026-12-01T09:36:06Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-01T09:36:06Z",
    "fecha_boletin": "2026-11-25",
    "registros": 23,
    "rechazados": 0,
@@ -195,8 +195,8 @@
    "frecuencia": "quincenal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-01T07:55:54Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-01T07:55:54Z",
+   "ultimo_intento_utc": "2026-12-01T09:36:14Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-01T09:36:14Z",
    "fecha_boletin": "2026-11-26",
    "registros": 42,
    "rechazados": 0,
