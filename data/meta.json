@@ -2,15 +2,15 @@
  "esquema": 1,
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
- "estado": "pendiente",
- "mensaje": "El boletín de hoy (2026-12-02) aún no está publicado; se reintentará más tarde.",
- "ultimo_intento_utc": "2026-12-02T16:26:20Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-02T16:26:20Z",
- "fecha_boletin": "2026-12-01",
- "registros": 50,
- "rechazados": 1,
- "sha256": "fa782a7cde590881357c2d26994c8db9415e1bf515fb2d9ac388e0f412055e78",
- "dias_con_datos": 57,
+ "estado": "ok",
+ "mensaje": "Boletines nuevos: 2026-12-02",
+ "ultimo_intento_utc": "2026-12-02T18:30:27Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:27Z",
+ "fecha_boletin": "2026-12-02",
+ "registros": 61,
+ "rechazados": 13,
+ "sha256": "63ec1ee099baec33f131838c2704b112ddeb32533886a822989a48e5e67ea581",
+ "dias_con_datos": 58,
  "meses_precios": [
   "2026-09",
   "2026-10",
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-11-22T03:29:41Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-11-22T22:49:12Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-02T16:26:20Z",
    "estado": "pendiente",
    "mensaje": "El boletín de hoy (2026-12-02) aún no está publicado; se reintentará más tarde."
+  },
+  {
+   "utc": "2026-12-02T18:30:27Z",
+   "estado": "ok",
+   "mensaje": "Boletines nuevos: 2026-12-02"
   }
  ],
  "fuentes": {
@@ -174,19 +174,20 @@
    "nombre": "Fruta importada",
    "frecuencia": "semanal",
    "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-02T16:26:32Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-02T16:26:32Z",
-   "fecha_boletin": "2026-11-25",
+   "mensaje": "Boletines nuevos: 2026-12-02",
+   "ultimo_intento_utc": "2026-12-02T18:30:41Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:41Z",
+   "fecha_boletin": "2026-12-02",
    "registros": 23,
    "rechazados": 0,
-   "boletines_con_datos": 18,
+   "boletines_con_datos": 19,
    "meses_precios": [
     "2026-07",
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "atrasado_desde": null,
    "ultimo_aviso_atraso": null
@@ -196,8 +197,8 @@
    "frecuencia": "quincenal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-02T16:26:41Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-02T16:26:41Z",
+   "ultimo_intento_utc": "2026-12-02T18:30:50Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:50Z",
    "fecha_boletin": "2026-11-26",
    "registros": 42,
    "rechazados": 0,
