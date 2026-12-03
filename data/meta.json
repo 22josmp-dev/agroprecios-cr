@@ -3,14 +3,14 @@
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
  "estado": "ok",
- "mensaje": "Boletines nuevos: 2026-12-02",
- "ultimo_intento_utc": "2026-12-02T18:30:27Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:27Z",
- "fecha_boletin": "2026-12-02",
- "registros": 61,
- "rechazados": 13,
- "sha256": "63ec1ee099baec33f131838c2704b112ddeb32533886a822989a48e5e67ea581",
- "dias_con_datos": 58,
+ "mensaje": "Boletines nuevos: 2026-12-03",
+ "ultimo_intento_utc": "2026-12-03T19:04:39Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-03T19:04:39Z",
+ "fecha_boletin": "2026-12-03",
+ "registros": 49,
+ "rechazados": 1,
+ "sha256": "9be2e4f834ef0fc688f57efdd4c4c5f0a619ac1f1bfb8675aef89966c35bbb95",
+ "dias_con_datos": 59,
  "meses_precios": [
   "2026-09",
   "2026-10",
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-11-22T22:49:12Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-11-23T01:08:33Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-02T18:30:27Z",
    "estado": "ok",
    "mensaje": "Boletines nuevos: 2026-12-02"
+  },
+  {
+   "utc": "2026-12-03T19:04:39Z",
+   "estado": "ok",
+   "mensaje": "Boletines nuevos: 2026-12-03"
   }
  ],
  "fuentes": {
@@ -174,9 +174,9 @@
    "nombre": "Fruta importada",
    "frecuencia": "semanal",
    "estado": "ok",
-   "mensaje": "Boletines nuevos: 2026-12-02",
-   "ultimo_intento_utc": "2026-12-02T18:30:41Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:41Z",
+   "mensaje": "Sin boletines nuevos; los datos están al día.",
+   "ultimo_intento_utc": "2026-12-03T19:04:52Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-03T19:04:52Z",
    "fecha_boletin": "2026-12-02",
    "registros": 23,
    "rechazados": 0,
@@ -197,8 +197,8 @@
    "frecuencia": "quincenal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-02T18:30:50Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-02T18:30:50Z",
+   "ultimo_intento_utc": "2026-12-03T19:05:01Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-03T19:05:01Z",
    "fecha_boletin": "2026-11-26",
    "registros": 42,
    "rechazados": 0,
