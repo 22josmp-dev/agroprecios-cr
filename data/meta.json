@@ -4,8 +4,8 @@
  "datos_de_ejemplo": false,
  "estado": "pendiente",
  "mensaje": "El boletín de hoy (2026-12-10) aún no está publicado; se reintentará más tarde.",
- "ultimo_intento_utc": "2026-12-10T07:08:04Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-10T07:08:04Z",
+ "ultimo_intento_utc": "2026-12-10T09:02:21Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-10T09:02:21Z",
  "fecha_boletin": "2026-12-09",
  "registros": 61,
  "rechazados": 12,
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-11-29T23:21:01Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-11-30T02:13:01Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-10T07:08:04Z",
    "estado": "pendiente",
    "mensaje": "El boletín de hoy (2026-12-10) aún no está publicado; se reintentará más tarde."
+  },
+  {
+   "utc": "2026-12-10T09:02:21Z",
+   "estado": "pendiente",
+   "mensaje": "El boletín de hoy (2026-12-10) aún no está publicado; se reintentará más tarde."
   }
  ],
  "fuentes": {
@@ -174,9 +174,9 @@
    "nombre": "Fruta importada",
    "frecuencia": "semanal",
    "estado": "ok",
-   "mensaje": "Boletines nuevos: 2026-12-09",
-   "ultimo_intento_utc": "2026-12-10T07:08:17Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-10T07:08:17Z",
+   "mensaje": "Sin boletines nuevos; los datos están al día.",
+   "ultimo_intento_utc": "2026-12-10T09:02:34Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-10T09:02:34Z",
    "fecha_boletin": "2026-12-09",
    "registros": 25,
    "rechazados": 1,
@@ -197,8 +197,8 @@
    "frecuencia": "quincenal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-10T07:08:26Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-10T07:08:26Z",
+   "ultimo_intento_utc": "2026-12-10T09:02:43Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-10T09:02:43Z",
    "fecha_boletin": "2026-11-26",
    "registros": 42,
    "rechazados": 0,
