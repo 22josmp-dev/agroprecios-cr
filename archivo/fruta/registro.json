@@ -245,5 +245,18 @@
   "rechazados": 0,
   "formato_numerico": "1,000.00",
   "error": null
+ },
+ {
+  "fecha": "2026-12-09",
+  "sha256": "51bae75752dc3d85eb80d369bb9818cf7b8db3f5d9d1e36089fca33ac49179f7",
+  "archivo": "archivo/fruta/boletines/2026/2026-12-09_51bae75752dc.pdf",
+  "nombre_original": "SIMM - Boletin Fruta Importada 2026-12-09.pdf",
+  "url_lista": "https://bpm.pima.go.cr/AccessDoc.aspx?Us9MxE9rVjtqcK/m3+jjtWvkg5DChOTX1usDan82DUenArdEa8gvJJy6Q/Hwyf3x",
+  "descargado_utc": "2026-12-10T07:08:17Z",
+  "estado": "procesado",
+  "registros": 25,
+  "rechazados": 1,
+  "formato_numerico": "1,000.00",
+  "error": null
  }
 ]

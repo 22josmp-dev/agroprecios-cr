@@ -1,0 +1,23 @@
+{
+ "esquema": 1,
+ "fecha_boletin": "2026-12-09",
+ "sha256": "51bae75752dc3d85eb80d369bb9818cf7b8db3f5d9d1e36089fca33ac49179f7",
+ "generado_utc": "2026-12-10T07:08:17Z",
+ "total": 1,
+ "rechazados": [
+  {
+   "producto": "Pera de Estados Unidos",
+   "unidad": "Caja (80-100 und)",
+   "valores": {
+    "minimo": "26,000.00",
+    "maximo": "27,000.00",
+    "moda": "27,000.00",
+    "promedio": "26,750.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  }
+ ]
+}
