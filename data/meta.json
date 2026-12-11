@@ -2,15 +2,15 @@
  "esquema": 1,
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
- "estado": "error",
- "mensaje": "El boletín de hoy (2026-12-10) no está publicado en el sitio del PIMA",
- "ultimo_intento_utc": "2026-12-10T11:34:16Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-10T09:02:21Z",
- "fecha_boletin": "2026-12-09",
- "registros": 61,
- "rechazados": 12,
- "sha256": "5f40d2512fe26ee260e17e79d2191952861a31c3748638e6516ae94ccf8027aa",
- "dias_con_datos": 63,
+ "estado": "pendiente",
+ "mensaje": "El boletín de hoy (2026-12-11) aún no está publicado; se reintentará más tarde.",
+ "ultimo_intento_utc": "2026-12-11T08:40:47Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-11T08:40:47Z",
+ "fecha_boletin": "2026-12-10",
+ "registros": 50,
+ "rechazados": 2,
+ "sha256": "e54f4e04d52bba61e779218abf76ba7487bbda5340decd3d226a6cc16a43fa8a",
+ "dias_con_datos": 64,
  "meses_precios": [
   "2026-09",
   "2026-10",
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-11-30T04:31:24Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-12-01T07:55:34Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-10T11:34:16Z",
    "estado": "error",
    "mensaje": "El boletín de hoy (2026-12-10) no está publicado en el sitio del PIMA"
+  },
+  {
+   "utc": "2026-12-11T08:40:47Z",
+   "estado": "pendiente",
+   "mensaje": "El boletín de hoy (2026-12-11) aún no está publicado; se reintentará más tarde."
   }
  ],
  "fuentes": {
@@ -175,8 +175,8 @@
    "frecuencia": "semanal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-10T11:34:28Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-10T11:34:28Z",
+   "ultimo_intento_utc": "2026-12-11T08:41:00Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-11T08:41:00Z",
    "fecha_boletin": "2026-12-09",
    "registros": 25,
    "rechazados": 1,
@@ -196,13 +196,13 @@
    "nombre": "Aromáticos y gourmet",
    "frecuencia": "quincenal",
    "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-10T11:34:37Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-10T11:34:37Z",
-   "fecha_boletin": "2026-11-26",
-   "registros": 42,
+   "mensaje": "Boletines nuevos: 2026-12-10",
+   "ultimo_intento_utc": "2026-12-11T08:41:09Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-11T08:41:09Z",
+   "fecha_boletin": "2026-12-10",
+   "registros": 43,
    "rechazados": 0,
-   "boletines_con_datos": 15,
+   "boletines_con_datos": 16,
    "meses_precios": [
     "2026-05",
     "2026-06",
@@ -210,7 +210,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
    ],
    "atrasado_desde": null,
    "ultimo_aviso_atraso": null

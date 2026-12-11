@@ -1,0 +1,37 @@
+{
+ "esquema": 1,
+ "fecha_boletin": "2026-12-10",
+ "sha256": "e54f4e04d52bba61e779218abf76ba7487bbda5340decd3d226a6cc16a43fa8a",
+ "generado_utc": "2026-12-11T08:40:47Z",
+ "total": 2,
+ "rechazados": [
+  {
+   "producto": "Cebolla seca morada importada",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "2,200.00",
+    "maximo": "2,200.00",
+    "moda": "2,200.00",
+    "promedio": "2,200.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Manga grande Tommy",
+   "unidad": "Caja plástica (17 kg)",
+   "valores": {
+    "minimo": "17,000.00",
+    "maximo": "18,000.00",
+    "moda": "18,000.00",
+    "promedio": "17,666.67"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  }
+ ]
+}
