@@ -4,8 +4,8 @@
  "datos_de_ejemplo": false,
  "estado": "pendiente",
  "mensaje": "El boletín de hoy (2026-12-11) aún no está publicado; se reintentará más tarde.",
- "ultimo_intento_utc": "2026-12-11T08:40:47Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-11T08:40:47Z",
+ "ultimo_intento_utc": "2026-12-11T10:37:58Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-11T10:37:58Z",
  "fecha_boletin": "2026-12-10",
  "registros": 50,
  "rechazados": 2,
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-12-01T07:55:34Z",
-   "estado": "ok",
-   "mensaje": "Boletines nuevos: 2026-11-30"
-  },
   {
    "utc": "2026-12-01T09:35:55Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-11T08:40:47Z",
    "estado": "pendiente",
    "mensaje": "El boletín de hoy (2026-12-11) aún no está publicado; se reintentará más tarde."
+  },
+  {
+   "utc": "2026-12-11T10:37:58Z",
+   "estado": "pendiente",
+   "mensaje": "El boletín de hoy (2026-12-11) aún no está publicado; se reintentará más tarde."
   }
  ],
  "fuentes": {
@@ -175,8 +175,8 @@
    "frecuencia": "semanal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-11T08:41:00Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-11T08:41:00Z",
+   "ultimo_intento_utc": "2026-12-11T10:38:09Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-11T10:38:09Z",
    "fecha_boletin": "2026-12-09",
    "registros": 25,
    "rechazados": 1,
@@ -196,9 +196,9 @@
    "nombre": "Aromáticos y gourmet",
    "frecuencia": "quincenal",
    "estado": "ok",
-   "mensaje": "Boletines nuevos: 2026-12-10",
-   "ultimo_intento_utc": "2026-12-11T08:41:09Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-11T08:41:09Z",
+   "mensaje": "Sin boletines nuevos; los datos están al día.",
+   "ultimo_intento_utc": "2026-12-11T10:38:17Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-11T10:38:17Z",
    "fecha_boletin": "2026-12-10",
    "registros": 43,
    "rechazados": 0,

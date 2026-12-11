@@ -5,7 +5,7 @@
  "id": "cebolla-seca-morada",
  "nombre": "Cebolla Seca Morada",
  "unidad_precio": "Kilo",
- "generado_utc": "2026-12-11T08:41:18Z",
+ "generado_utc": "2026-12-11T10:38:25Z",
  "nota": "Precio mensual: tabla del índice estacional del SIMM (promedio al por mayor). Meses recientes marcados en 'meses_boletin_diario': media de la moda diaria del boletín.",
  "precio": {
   "2018": [
