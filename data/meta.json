@@ -4,8 +4,8 @@
  "datos_de_ejemplo": false,
  "estado": "ok",
  "mensaje": "Sin boletines nuevos; los datos están al día.",
- "ultimo_intento_utc": "2026-12-13T07:04:31Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-13T07:04:31Z",
+ "ultimo_intento_utc": "2026-12-13T08:53:51Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-13T08:53:51Z",
  "fecha_boletin": "2026-12-11",
  "registros": 55,
  "rechazados": 1,
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-12-03T19:04:39Z",
-   "estado": "ok",
-   "mensaje": "Boletines nuevos: 2026-12-03"
-  },
   {
    "utc": "2026-12-03T20:44:26Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-13T07:04:31Z",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día."
+  },
+  {
+   "utc": "2026-12-13T08:53:51Z",
+   "estado": "ok",
+   "mensaje": "Sin boletines nuevos; los datos están al día."
   }
  ],
  "fuentes": {
@@ -175,8 +175,8 @@
    "frecuencia": "semanal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-13T07:04:53Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-13T07:04:53Z",
+   "ultimo_intento_utc": "2026-12-13T08:54:04Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-13T08:54:04Z",
    "fecha_boletin": "2026-12-09",
    "registros": 25,
    "rechazados": 1,
@@ -197,8 +197,8 @@
    "frecuencia": "quincenal",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-13T07:05:07Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-13T07:05:07Z",
+   "ultimo_intento_utc": "2026-12-13T08:54:14Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-13T08:54:14Z",
    "fecha_boletin": "2026-12-10",
    "registros": 43,
    "rechazados": 0,
