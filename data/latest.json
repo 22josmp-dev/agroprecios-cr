@@ -2,20 +2,20 @@
  "esquema": 2,
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
- "fecha_boletin": "2026-12-15",
- "generado_utc": "2026-12-16T08:10:09Z",
+ "fecha_boletin": "2026-12-16",
+ "generado_utc": "2026-12-16T23:36:01Z",
  "fuentes": {
   "diario": {
    "nombre": "Boletín diario",
    "frecuencia": "diaria",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "ventana_promedio_dias": 30,
    "texto_promedio": "los últimos 30 días"
   },
   "fruta": {
    "nombre": "Fruta importada",
    "frecuencia": "semanal",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "ventana_promedio_dias": 35,
    "texto_promedio": "las últimas 5 semanas"
   },
@@ -35,24 +35,24 @@
    "cultivo_id": "aguacate",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
-   "minimo": 14000.0,
-   "maximo": 15000.0,
-   "moda": 14000.0,
-   "promedio": 14333.33,
-   "precio_kg": 1433.33,
+   "minimo": 13000.0,
+   "maximo": 14000.0,
+   "moda": 13000.0,
+   "promedio": 13250.0,
+   "precio_kg": 1325.0,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 13666.67,
-    "variacion_pct": 4.9
+    "fecha": "2026-12-09",
+    "promedio": 14333.33,
+    "variacion_pct": -7.6
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 14670.83,
-    "variacion_pct": -2.3
+    "boletines": 5,
+    "promedio": 14603.33,
+    "variacion_pct": -9.3
    }
   },
   {
@@ -62,24 +62,24 @@
    "cultivo_id": "aguacate",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
    "minimo": 16000.0,
    "maximo": 17000.0,
-   "moda": 17000.0,
-   "promedio": 16600.0,
-   "precio_kg": 1660.0,
+   "moda": 16000.0,
+   "promedio": 16400.0,
+   "precio_kg": 1640.0,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 15600.0,
-    "variacion_pct": 6.4
+    "fecha": "2026-12-09",
+    "promedio": 16600.0,
+    "variacion_pct": -1.2
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 16435.72,
-    "variacion_pct": 1.0
+    "boletines": 5,
+    "promedio": 16468.57,
+    "variacion_pct": -0.4
    }
   },
   {
@@ -89,24 +89,24 @@
    "cultivo_id": "aguacate",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
    "minimo": 18000.0,
    "maximo": 19000.0,
    "moda": 18000.0,
-   "promedio": 18428.57,
-   "precio_kg": 1842.86,
+   "promedio": 18285.71,
+   "precio_kg": 1828.57,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 18272.73,
-    "variacion_pct": 0.9
+    "fecha": "2026-12-09",
+    "promedio": 18428.57,
+    "variacion_pct": -0.8
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 18542.79,
-    "variacion_pct": -0.6
+    "boletines": 5,
+    "promedio": 18519.94,
+    "variacion_pct": -1.3
    }
   },
   {
@@ -143,24 +143,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
    "minimo": 15000.0,
    "maximo": 16000.0,
    "moda": 15000.0,
-   "promedio": 15428.57,
-   "precio_kg": 1542.86,
+   "promedio": 15333.33,
+   "precio_kg": 1533.33,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 14600.0,
-    "variacion_pct": 5.7
+    "fecha": "2026-12-09",
+    "promedio": 15428.57,
+    "variacion_pct": -0.6
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 14734.92,
-    "variacion_pct": 4.7
+    "boletines": 5,
+    "promedio": 14873.65,
+    "variacion_pct": 3.1
    }
   },
   {
@@ -170,24 +170,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
    "minimo": 15000.0,
    "maximo": 16000.0,
    "moda": 15000.0,
-   "promedio": 15375.0,
-   "precio_kg": 1537.5,
+   "promedio": 15333.33,
+   "precio_kg": 1533.33,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 15428.57,
+    "fecha": "2026-12-09",
+    "promedio": 15375.0,
     "variacion_pct": -0.3
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 15044.64,
-    "variacion_pct": 2.2
+    "boletines": 5,
+    "promedio": 15110.71,
+    "variacion_pct": 1.5
    }
   },
   {
@@ -197,51 +197,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
    "minimo": 15000.0,
    "maximo": 16000.0,
    "moda": 16000.0,
-   "promedio": 15750.0,
-   "precio_kg": 1575.0,
+   "promedio": 15600.0,
+   "precio_kg": 1560.0,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 14750.0,
-    "variacion_pct": 6.8
+    "fecha": "2026-12-09",
+    "promedio": 15750.0,
+    "variacion_pct": -1.0
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 14962.5,
-    "variacion_pct": 5.3
-   }
-  },
-  {
-   "id": "ajo-de-china-puro-blanco-presentacion-trenza-1-kg",
-   "nombre": "Ajo de China puro blanco (presentación trenza 1 kg)",
-   "cultivo": "Ajo",
-   "cultivo_id": "ajo",
-   "categoria": "fruta importada",
-   "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
-   "unidad": "Caja (10 kg)",
-   "kg": 10.0,
-   "minimo": 16000.0,
-   "maximo": 17000.0,
-   "moda": 16000.0,
-   "promedio": 16333.33,
-   "precio_kg": 1633.33,
-   "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 16333.33,
-    "variacion_pct": 0.0
-   },
-   "vs_semana": null,
-   "vs_promedio": {
-    "boletines": 4,
-    "promedio": 16416.67,
-    "variacion_pct": -0.5
+    "boletines": 5,
+    "promedio": 15120.0,
+    "variacion_pct": 3.2
    }
   },
   {
@@ -251,24 +224,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
-   "minimo": 12000.0,
+   "minimo": 13000.0,
    "maximo": 14000.0,
    "moda": 14000.0,
-   "promedio": 13384.62,
-   "precio_kg": 1338.46,
+   "promedio": 13727.27,
+   "precio_kg": 1372.73,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 12600.0,
-    "variacion_pct": 6.2
+    "fecha": "2026-12-09",
+    "promedio": 13384.62,
+    "variacion_pct": 2.6
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 11922.84,
-    "variacion_pct": 12.3
+    "boletines": 5,
+    "promedio": 12215.19,
+    "variacion_pct": 12.4
    }
   },
   {
@@ -278,24 +251,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
-   "minimo": 12000.0,
+   "minimo": 13000.0,
    "maximo": 14000.0,
    "moda": 14000.0,
-   "promedio": 13416.67,
-   "precio_kg": 1341.67,
+   "promedio": 13727.27,
+   "precio_kg": 1372.73,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 12588.24,
-    "variacion_pct": 6.6
+    "fecha": "2026-12-09",
+    "promedio": 13416.67,
+    "variacion_pct": 2.3
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 12244.68,
-    "variacion_pct": 9.6
+    "boletines": 5,
+    "promedio": 12479.08,
+    "variacion_pct": 10.0
    }
   },
   {
@@ -305,24 +278,24 @@
    "cultivo_id": "ajo",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (10 kg)",
    "kg": 10.0,
-   "minimo": 17000.0,
-   "maximo": 18000.0,
-   "moda": 18000.0,
-   "promedio": 17625.0,
-   "precio_kg": 1762.5,
+   "minimo": 15000.0,
+   "maximo": 17000.0,
+   "moda": 15000.0,
+   "promedio": 15666.67,
+   "precio_kg": 1566.67,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 16454.55,
-    "variacion_pct": 7.1
+    "fecha": "2026-12-09",
+    "promedio": 17625.0,
+    "variacion_pct": -11.1
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 16375.88,
-    "variacion_pct": 7.6
+    "boletines": 5,
+    "promedio": 16625.7,
+    "variacion_pct": -5.8
    }
   },
   {
@@ -386,28 +359,28 @@
    "cultivo_id": "apio",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Mata",
    "kg": null,
    "minimo": 1200.0,
    "maximo": 1500.0,
-   "moda": 1300.0,
-   "promedio": 1343.75,
+   "moda": 1500.0,
+   "promedio": 1377.78,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1287.5,
-    "variacion_pct": 4.4
+    "fecha": "2026-12-15",
+    "promedio": 1343.75,
+    "variacion_pct": 2.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1254.55,
-    "variacion_pct": 7.1
+    "fecha": "2026-12-09",
+    "promedio": 1362.5,
+    "variacion_pct": 1.1
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1315.76,
-    "variacion_pct": 2.1
+    "boletines": 22,
+    "promedio": 1317.03,
+    "variacion_pct": 4.6
    }
   },
   {
@@ -444,24 +417,24 @@
    "cultivo_id": "arandano",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Bandeja (125 g)",
    "kg": 0.125,
-   "minimo": 1200.0,
+   "minimo": 1100.0,
    "maximo": 1300.0,
-   "moda": 1200.0,
-   "promedio": 1242.86,
-   "precio_kg": 9942.88,
+   "moda": 1300.0,
+   "promedio": 1220.0,
+   "precio_kg": 9760.0,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 1280.0,
-    "variacion_pct": -2.9
+    "fecha": "2026-12-09",
+    "promedio": 1242.86,
+    "variacion_pct": -1.8
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 1253.09,
-    "variacion_pct": -0.8
+    "boletines": 5,
+    "promedio": 1251.04,
+    "variacion_pct": -2.5
    }
   },
   {
@@ -498,28 +471,59 @@
    "cultivo_id": "ayote",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 250.0,
    "maximo": 350.0,
    "moda": 300.0,
-   "promedio": 295.0,
-   "precio_kg": 295.0,
+   "promedio": 310.0,
+   "precio_kg": 310.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 313.64,
-    "variacion_pct": -5.9
+    "fecha": "2026-12-15",
+    "promedio": 295.0,
+    "variacion_pct": 5.1
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 296.15,
-    "variacion_pct": -0.4
+    "fecha": "2026-12-09",
+    "promedio": 310.0,
+    "variacion_pct": 0.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 311.54,
-    "variacion_pct": -5.3
+    "boletines": 22,
+    "promedio": 310.79,
+    "variacion_pct": -0.3
+   }
+  },
+  {
+   "id": "ayote-tierno",
+   "nombre": "Ayote tierno",
+   "cultivo": "Ayote",
+   "cultivo_id": "ayote",
+   "categoria": "hortaliza",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Unidad",
+   "kg": null,
+   "minimo": 400.0,
+   "maximo": 600.0,
+   "moda": 500.0,
+   "promedio": 483.33,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 463.64,
+    "variacion_pct": 4.2
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 463.64,
+    "variacion_pct": 4.2
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 404.86,
+    "variacion_pct": 19.4
    }
   },
   {
@@ -529,28 +533,28 @@
    "cultivo_id": "banano",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 30.0,
    "maximo": 35.0,
    "moda": 35.0,
-   "promedio": 34.0,
+   "promedio": 32.73,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 32.78,
-    "variacion_pct": 3.7
+    "fecha": "2026-12-15",
+    "promedio": 34.0,
+    "variacion_pct": -3.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 33.0,
-    "variacion_pct": 3.0
+    "fecha": "2026-12-09",
+    "promedio": 32.83,
+    "variacion_pct": -0.3
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 31.45,
-    "variacion_pct": 8.1
+    "boletines": 22,
+    "promedio": 31.56,
+    "variacion_pct": 3.7
    }
   },
   {
@@ -560,28 +564,28 @@
    "cultivo_id": "banano",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja",
    "kg": null,
    "minimo": 3000.0,
    "maximo": 3500.0,
-   "moda": 3000.0,
-   "promedio": 3200.0,
+   "moda": 3500.0,
+   "promedio": 3285.71,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 3337.5,
-    "variacion_pct": -4.1
+    "fecha": "2026-12-15",
+    "promedio": 3200.0,
+    "variacion_pct": 2.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 3200.0,
-    "variacion_pct": 0.0
+    "fecha": "2026-12-09",
+    "promedio": 3312.5,
+    "variacion_pct": -0.8
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 3150.46,
-    "variacion_pct": 1.6
+    "boletines": 22,
+    "promedio": 3152.71,
+    "variacion_pct": 4.2
    }
   },
   {
@@ -618,7 +622,7 @@
    "cultivo_id": "brocoli",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 500.0,
@@ -627,19 +631,19 @@
    "promedio": 526.67,
    "precio_kg": 526.67,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 530.77,
-    "variacion_pct": -0.8
+    "fecha": "2026-12-15",
+    "promedio": 526.67,
+    "variacion_pct": 0.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 592.31,
-    "variacion_pct": -11.1
+    "fecha": "2026-12-09",
+    "promedio": 605.56,
+    "variacion_pct": -13.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 923.4,
-    "variacion_pct": -43.0
+    "boletines": 22,
+    "promedio": 905.37,
+    "variacion_pct": -41.8
    }
   },
   {
@@ -649,28 +653,59 @@
    "cultivo_id": "camote",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 900.0,
-   "maximo": 1200.0,
+   "maximo": 1000.0,
    "moda": 1000.0,
-   "promedio": 1010.0,
-   "precio_kg": 1010.0,
+   "promedio": 985.71,
+   "precio_kg": 985.71,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1012.5,
-    "variacion_pct": -0.2
+    "fecha": "2026-12-15",
+    "promedio": 1010.0,
+    "variacion_pct": -2.4
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 950.0,
-    "variacion_pct": 6.3
+    "fecha": "2026-12-09",
+    "promedio": 1077.78,
+    "variacion_pct": -8.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1120.26,
-    "variacion_pct": -9.8
+    "boletines": 22,
+    "promedio": 1115.25,
+    "variacion_pct": -11.6
+   }
+  },
+  {
+   "id": "camote-zanahoria",
+   "nombre": "Camote Zanahoria",
+   "cultivo": "Camote",
+   "cultivo_id": "camote",
+   "categoria": "raíz y tubérculo",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Kilo",
+   "kg": 1.0,
+   "minimo": 1200.0,
+   "maximo": 1400.0,
+   "moda": 1300.0,
+   "promedio": 1316.67,
+   "precio_kg": 1316.67,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 1277.78,
+    "variacion_pct": 3.0
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 1277.78,
+    "variacion_pct": 3.0
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 1310.16,
+    "variacion_pct": 0.5
    }
   },
   {
@@ -680,28 +715,28 @@
    "cultivo_id": "cebolla",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1600.0,
    "maximo": 1700.0,
    "moda": 1600.0,
-   "promedio": 1637.5,
-   "precio_kg": 1637.5,
+   "promedio": 1644.44,
+   "precio_kg": 1644.44,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1658.33,
-    "variacion_pct": -1.3
+    "fecha": "2026-12-15",
+    "promedio": 1637.5,
+    "variacion_pct": 0.4
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1646.15,
-    "variacion_pct": -0.5
+    "fecha": "2026-12-09",
+    "promedio": 1688.89,
+    "variacion_pct": -2.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1206.78,
-    "variacion_pct": 35.7
+    "boletines": 22,
+    "promedio": 1226.36,
+    "variacion_pct": 34.1
    }
   },
   {
@@ -711,28 +746,28 @@
    "cultivo_id": "cebolla",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1500.0,
    "maximo": 1600.0,
    "moda": 1600.0,
-   "promedio": 1590.91,
-   "precio_kg": 1590.91,
+   "promedio": 1570.0,
+   "precio_kg": 1570.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1575.0,
-    "variacion_pct": 1.0
+    "fecha": "2026-12-15",
+    "promedio": 1590.91,
+    "variacion_pct": -1.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1645.45,
-    "variacion_pct": -3.3
+    "fecha": "2026-12-09",
+    "promedio": 1688.89,
+    "variacion_pct": -7.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1187.47,
-    "variacion_pct": 34.0
+    "boletines": 22,
+    "promedio": 1205.81,
+    "variacion_pct": 30.2
    }
   },
   {
@@ -742,28 +777,28 @@
    "cultivo_id": "cebolla",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 1600.0,
+   "minimo": 1700.0,
    "maximo": 1700.0,
    "moda": 1700.0,
-   "promedio": 1681.25,
-   "precio_kg": 1681.25,
+   "promedio": 1700.0,
+   "precio_kg": 1700.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1666.67,
-    "variacion_pct": 0.9
+    "fecha": "2026-12-15",
+    "promedio": 1681.25,
+    "variacion_pct": 1.1
    },
    "vs_semana": {
-    "fecha": "2026-12-02",
-    "promedio": 1283.33,
-    "variacion_pct": 31.0
+    "fecha": "2026-12-09",
+    "promedio": 1733.33,
+    "variacion_pct": -1.9
    },
    "vs_promedio": {
-    "boletines": 10,
-    "promedio": 1392.0,
-    "variacion_pct": 20.8
+    "boletines": 11,
+    "promedio": 1418.29,
+    "variacion_pct": 19.9
    }
   },
   {
@@ -773,28 +808,28 @@
    "cultivo_id": "cebolla",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1500.0,
    "maximo": 1600.0,
    "moda": 1600.0,
-   "promedio": 1590.91,
-   "precio_kg": 1590.91,
+   "promedio": 1570.0,
+   "precio_kg": 1570.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1585.0,
-    "variacion_pct": 0.4
+    "fecha": "2026-12-15",
+    "promedio": 1590.91,
+    "variacion_pct": -1.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1646.15,
-    "variacion_pct": -3.4
+    "fecha": "2026-12-09",
+    "promedio": 1688.89,
+    "variacion_pct": -7.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1190.29,
-    "variacion_pct": 33.7
+    "boletines": 22,
+    "promedio": 1208.5,
+    "variacion_pct": 29.9
    }
   },
   {
@@ -804,28 +839,59 @@
    "cultivo_id": "cebolla",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1200.0,
-   "maximo": 1400.0,
+   "maximo": 1500.0,
    "moda": 1300.0,
-   "promedio": 1307.69,
-   "precio_kg": 1307.69,
+   "promedio": 1308.33,
+   "precio_kg": 1308.33,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1300.0,
-    "variacion_pct": 0.6
+    "fecha": "2026-12-15",
+    "promedio": 1307.69,
+    "variacion_pct": 0.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1321.43,
-    "variacion_pct": -1.0
+    "fecha": "2026-12-09",
+    "promedio": 1355.56,
+    "variacion_pct": -3.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1146.5,
-    "variacion_pct": 14.1
+    "boletines": 22,
+    "promedio": 1153.83,
+    "variacion_pct": 13.4
+   }
+  },
+  {
+   "id": "cebollino",
+   "nombre": "Cebollino",
+   "cultivo": "Cebollino",
+   "cultivo_id": "cebollino",
+   "categoria": "hortaliza",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Rollo",
+   "kg": null,
+   "minimo": 200.0,
+   "maximo": 250.0,
+   "moda": 250.0,
+   "promedio": 245.0,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 250.0,
+    "variacion_pct": -2.0
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 250.0,
+    "variacion_pct": -2.0
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 258.75,
+    "variacion_pct": -5.3
    }
   },
   {
@@ -862,28 +928,28 @@
    "cultivo_id": "chayote",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Java",
    "kg": null,
-   "minimo": 13000.0,
+   "minimo": 12000.0,
    "maximo": 15000.0,
    "moda": 15000.0,
-   "promedio": 14142.86,
+   "promedio": 14500.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 14428.57,
-    "variacion_pct": -2.0
+    "fecha": "2026-12-15",
+    "promedio": 14142.86,
+    "variacion_pct": 2.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 15111.11,
-    "variacion_pct": -6.4
+    "fecha": "2026-12-09",
+    "promedio": 14777.78,
+    "variacion_pct": -1.9
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 14638.31,
-    "variacion_pct": -3.4
+    "boletines": 22,
+    "promedio": 14615.79,
+    "variacion_pct": -0.8
    }
   },
   {
@@ -893,28 +959,28 @@
    "cultivo_id": "chayote",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Java",
    "kg": null,
-   "minimo": 10000.0,
-   "maximo": 12000.0,
+   "minimo": 8000.0,
+   "maximo": 10000.0,
    "moda": 10000.0,
-   "promedio": 10750.0,
+   "promedio": 9666.67,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 9875.0,
-    "variacion_pct": 8.9
+    "fecha": "2026-12-15",
+    "promedio": 10750.0,
+    "variacion_pct": -10.1
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 11333.33,
-    "variacion_pct": -5.1
+    "fecha": "2026-12-09",
+    "promedio": 10375.0,
+    "variacion_pct": -6.8
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 10972.76,
-    "variacion_pct": -2.0
+    "boletines": 22,
+    "promedio": 10962.64,
+    "variacion_pct": -11.8
    }
   },
   {
@@ -951,28 +1017,28 @@
    "cultivo_id": "chile-dulce",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica",
    "kg": null,
    "minimo": 22000.0,
    "maximo": 24000.0,
    "moda": 22000.0,
-   "promedio": 22875.0,
+   "promedio": 22833.33,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 20750.0,
-    "variacion_pct": 10.2
+    "fecha": "2026-12-15",
+    "promedio": 22875.0,
+    "variacion_pct": -0.2
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 30800.0,
-    "variacion_pct": -25.7
+    "fecha": "2026-12-09",
+    "promedio": 31142.86,
+    "variacion_pct": -26.7
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 27400.45,
-    "variacion_pct": -16.5
+    "boletines": 22,
+    "promedio": 27194.74,
+    "variacion_pct": -16.0
    }
   },
   {
@@ -982,28 +1048,28 @@
    "cultivo_id": "chile-dulce",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica",
    "kg": null,
    "minimo": 18000.0,
-   "maximo": 21000.0,
-   "moda": 20000.0,
-   "promedio": 19583.33,
+   "maximo": 19000.0,
+   "moda": 18000.0,
+   "promedio": 18200.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 17181.82,
-    "variacion_pct": 14.0
+    "fecha": "2026-12-15",
+    "promedio": 19583.33,
+    "variacion_pct": -7.1
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 28888.89,
-    "variacion_pct": -32.2
+    "fecha": "2026-12-09",
+    "promedio": 27000.0,
+    "variacion_pct": -32.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 23685.72,
-    "variacion_pct": -17.3
+    "boletines": 22,
+    "promedio": 23499.25,
+    "variacion_pct": -22.6
    }
   },
   {
@@ -1013,7 +1079,7 @@
    "cultivo_id": "chile-dulce",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica",
    "kg": null,
    "minimo": 16000.0,
@@ -1022,19 +1088,19 @@
    "promedio": 16666.67,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 16571.43,
-    "variacion_pct": 0.6
+    "fecha": "2026-12-15",
+    "promedio": 16666.67,
+    "variacion_pct": 0.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 27300.0,
-    "variacion_pct": -38.9
+    "fecha": "2026-12-09",
+    "promedio": 27000.0,
+    "variacion_pct": -38.3
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 22572.62,
-    "variacion_pct": -26.2
+    "boletines": 22,
+    "promedio": 22304.17,
+    "variacion_pct": -25.3
    }
   },
   {
@@ -1044,28 +1110,28 @@
    "cultivo_id": "chile-dulce",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica",
    "kg": null,
-   "minimo": 8000.0,
+   "minimo": 9000.0,
    "maximo": 10000.0,
-   "moda": 8000.0,
-   "promedio": 8941.18,
+   "moda": 10000.0,
+   "promedio": 9571.43,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 8625.0,
-    "variacion_pct": 3.7
+    "fecha": "2026-12-15",
+    "promedio": 8941.18,
+    "variacion_pct": 7.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 16250.0,
-    "variacion_pct": -45.0
+    "fecha": "2026-12-09",
+    "promedio": 16571.43,
+    "variacion_pct": -42.2
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 15047.58,
-    "variacion_pct": -40.6
+    "boletines": 22,
+    "promedio": 14770.02,
+    "variacion_pct": -35.2
    }
   },
   {
@@ -1129,24 +1195,24 @@
    "cultivo_id": "ciruela",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 2500.0,
    "maximo": 2600.0,
    "moda": 2500.0,
-   "promedio": 2514.29,
-   "precio_kg": 2514.29,
+   "promedio": 2533.33,
+   "precio_kg": 2533.33,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 2480.0,
-    "variacion_pct": 1.4
+    "fecha": "2026-12-09",
+    "promedio": 2514.29,
+    "variacion_pct": 0.8
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 2505.07,
-    "variacion_pct": 0.4
+    "boletines": 5,
+    "promedio": 2506.91,
+    "variacion_pct": 1.1
    }
   },
   {
@@ -1156,28 +1222,28 @@
    "cultivo_id": "coliflor",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 1000.0,
-   "maximo": 1500.0,
+   "maximo": 1200.0,
    "moda": 1200.0,
-   "promedio": 1207.69,
+   "promedio": 1105.26,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1253.33,
-    "variacion_pct": -3.6
+    "fecha": "2026-12-15",
+    "promedio": 1207.69,
+    "variacion_pct": -8.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1346.15,
-    "variacion_pct": -10.3
+    "fecha": "2026-12-09",
+    "promedio": 1220.0,
+    "variacion_pct": -9.4
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1409.05,
-    "variacion_pct": -14.3
+    "boletines": 22,
+    "promedio": 1399.9,
+    "variacion_pct": -21.0
    }
   },
   {
@@ -1187,28 +1253,28 @@
    "cultivo_id": "culantro",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Rollo de 10 rollitos",
    "kg": null,
    "minimo": 800.0,
-   "maximo": 1000.0,
-   "moda": 1000.0,
-   "promedio": 908.33,
+   "maximo": 900.0,
+   "moda": 800.0,
+   "promedio": 810.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 916.67,
-    "variacion_pct": -0.9
+    "fecha": "2026-12-15",
+    "promedio": 908.33,
+    "variacion_pct": -10.8
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 957.14,
-    "variacion_pct": -5.1
+    "fecha": "2026-12-09",
+    "promedio": 880.0,
+    "variacion_pct": -8.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 983.96,
-    "variacion_pct": -7.7
+    "boletines": 22,
+    "promedio": 980.52,
+    "variacion_pct": -17.4
    }
   },
   {
@@ -1272,28 +1338,28 @@
    "cultivo_id": "elote",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 100.0,
    "maximo": 150.0,
    "moda": 120.0,
-   "promedio": 119.0,
+   "promedio": 124.62,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 131.67,
-    "variacion_pct": -9.6
+    "fecha": "2026-12-15",
+    "promedio": 119.0,
+    "variacion_pct": 4.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 130.0,
-    "variacion_pct": -8.5
+    "fecha": "2026-12-09",
+    "promedio": 120.83,
+    "variacion_pct": 3.1
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 128.68,
-    "variacion_pct": -7.5
+    "boletines": 22,
+    "promedio": 128.24,
+    "variacion_pct": -2.8
    }
   },
   {
@@ -1351,6 +1417,37 @@
    }
   },
   {
+   "id": "espinaca",
+   "nombre": "Espinaca",
+   "cultivo": "Espinaca",
+   "cultivo_id": "espinaca",
+   "categoria": "hortaliza",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Rollo",
+   "kg": null,
+   "minimo": 250.0,
+   "maximo": 300.0,
+   "moda": 250.0,
+   "promedio": 260.0,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 268.75,
+    "variacion_pct": -3.3
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 268.75,
+    "variacion_pct": -3.3
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 268.23,
+    "variacion_pct": -3.1
+   }
+  },
+  {
    "id": "estragon",
    "nombre": "Estragón",
    "cultivo": "Estragón",
@@ -1375,6 +1472,68 @@
     "boletines": 4,
     "promedio": 331.39,
     "variacion_pct": -4.4
+   }
+  },
+  {
+   "id": "fresa-1-kg",
+   "nombre": "Fresa (1 Kg)",
+   "cultivo": "Fresa",
+   "cultivo_id": "fresa",
+   "categoria": "fruta",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Bandeja (1 kg)",
+   "kg": 1.0,
+   "minimo": 2400.0,
+   "maximo": 2500.0,
+   "moda": 2500.0,
+   "promedio": 2472.73,
+   "precio_kg": 2472.73,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 2460.0,
+    "variacion_pct": 0.5
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 2460.0,
+    "variacion_pct": 0.5
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 2599.94,
+    "variacion_pct": -4.9
+   }
+  },
+  {
+   "id": "fresa-400-g",
+   "nombre": "Fresa (400 g)",
+   "cultivo": "Fresa",
+   "cultivo_id": "fresa",
+   "categoria": "fruta",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Bandeja (400 g)",
+   "kg": 0.4,
+   "minimo": 1100.0,
+   "maximo": 1300.0,
+   "moda": 1200.0,
+   "promedio": 1207.69,
+   "precio_kg": 3019.22,
+   "vs_anterior": {
+    "fecha": "2026-12-09",
+    "promedio": 1233.33,
+    "variacion_pct": -2.1
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 1233.33,
+    "variacion_pct": -2.1
+   },
+   "vs_promedio": {
+    "boletines": 4,
+    "promedio": 1220.71,
+    "variacion_pct": -1.1
    }
   },
   {
@@ -1573,28 +1732,28 @@
    "cultivo_id": "jengibre",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 900.0,
+   "minimo": 1000.0,
    "maximo": 1000.0,
    "moda": 1000.0,
-   "promedio": 987.5,
-   "precio_kg": 987.5,
+   "promedio": 1000.0,
+   "precio_kg": 1000.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1028.57,
-    "variacion_pct": -4.0
+    "fecha": "2026-12-15",
+    "promedio": 987.5,
+    "variacion_pct": 1.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 955.56,
-    "variacion_pct": 3.3
+    "fecha": "2026-12-09",
+    "promedio": 1020.0,
+    "variacion_pct": -2.0
    },
    "vs_promedio": {
-    "boletines": 21,
+    "boletines": 22,
     "promedio": 987.4,
-    "variacion_pct": 0.0
+    "variacion_pct": 1.3
    }
   },
   {
@@ -1604,24 +1763,24 @@
    "cultivo_id": "kiwi",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 2500.0,
    "maximo": 2600.0,
    "moda": 2500.0,
-   "promedio": 2533.33,
-   "precio_kg": 2533.33,
+   "promedio": 2525.0,
+   "precio_kg": 2525.0,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 2583.33,
-    "variacion_pct": -1.9
+    "fecha": "2026-12-09",
+    "promedio": 2533.33,
+    "variacion_pct": -0.3
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 2587.5,
-    "variacion_pct": -2.1
+    "boletines": 5,
+    "promedio": 2576.67,
+    "variacion_pct": -2.0
    }
   },
   {
@@ -1631,28 +1790,28 @@
    "cultivo_id": "lechuga",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 250.0,
    "maximo": 300.0,
    "moda": 250.0,
-   "promedio": 257.69,
+   "promedio": 254.17,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 261.11,
-    "variacion_pct": -1.3
+    "fecha": "2026-12-15",
+    "promedio": 257.69,
+    "variacion_pct": -1.4
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 265.38,
-    "variacion_pct": -2.9
+    "fecha": "2026-12-09",
+    "promedio": 262.5,
+    "variacion_pct": -3.2
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 263.23,
-    "variacion_pct": -2.1
+    "boletines": 22,
+    "promedio": 262.98,
+    "variacion_pct": -3.4
    }
   },
   {
@@ -1770,28 +1929,28 @@
    "cultivo_id": "limon-mandarina",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 60.0,
-   "maximo": 70.0,
+   "maximo": 80.0,
    "moda": 70.0,
-   "promedio": 66.25,
+   "promedio": 67.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 60.91,
-    "variacion_pct": 8.8
+    "fecha": "2026-12-15",
+    "promedio": 66.25,
+    "variacion_pct": 1.1
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 61.11,
-    "variacion_pct": 8.4
+    "fecha": "2026-12-09",
+    "promedio": 56.43,
+    "variacion_pct": 18.7
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 58.5,
-    "variacion_pct": 13.2
+    "boletines": 22,
+    "promedio": 58.85,
+    "variacion_pct": 13.8
    }
   },
   {
@@ -1801,28 +1960,28 @@
    "cultivo_id": "limon-mesino",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
-   "minimo": 120.0,
+   "minimo": 100.0,
    "maximo": 130.0,
    "moda": 120.0,
-   "promedio": 121.43,
+   "promedio": 115.71,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 110.91,
-    "variacion_pct": 9.5
+    "fecha": "2026-12-15",
+    "promedio": 121.43,
+    "variacion_pct": -4.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 112.0,
-    "variacion_pct": 8.4
+    "fecha": "2026-12-09",
+    "promedio": 108.33,
+    "variacion_pct": 6.8
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 104.47,
-    "variacion_pct": 16.2
+    "boletines": 22,
+    "promedio": 105.24,
+    "variacion_pct": 9.9
    }
   },
   {
@@ -1832,24 +1991,86 @@
    "cultivo_id": "mandarina",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 1700.0,
-   "maximo": 1800.0,
+   "minimo": 1600.0,
+   "maximo": 1700.0,
    "moda": 1700.0,
-   "promedio": 1742.86,
-   "precio_kg": 1742.86,
+   "promedio": 1666.67,
+   "precio_kg": 1666.67,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 1683.33,
-    "variacion_pct": 3.5
+    "fecha": "2026-12-09",
+    "promedio": 1742.86,
+    "variacion_pct": -4.4
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 1730.5,
-    "variacion_pct": 0.7
+    "boletines": 5,
+    "promedio": 1732.98,
+    "variacion_pct": -3.8
+   }
+  },
+  {
+   "id": "mandarina-primera",
+   "nombre": "Mandarina primera",
+   "cultivo": "Mandarina",
+   "cultivo_id": "mandarina",
+   "categoria": "fruta",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Unidad",
+   "kg": null,
+   "minimo": 200.0,
+   "maximo": 200.0,
+   "moda": 200.0,
+   "promedio": 200.0,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-14",
+    "promedio": 196.0,
+    "variacion_pct": 2.0
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 200.0,
+    "variacion_pct": 0.0
+   },
+   "vs_promedio": {
+    "boletines": 13,
+    "promedio": 200.13,
+    "variacion_pct": -0.1
+   }
+  },
+  {
+   "id": "mandarina-segunda",
+   "nombre": "Mandarina segunda",
+   "cultivo": "Mandarina",
+   "cultivo_id": "mandarina",
+   "categoria": "fruta",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Unidad",
+   "kg": null,
+   "minimo": 150.0,
+   "maximo": 150.0,
+   "moda": 150.0,
+   "promedio": 150.0,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-14",
+    "promedio": 140.0,
+    "variacion_pct": 7.1
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 130.0,
+    "variacion_pct": 15.4
+   },
+   "vs_promedio": {
+    "boletines": 13,
+    "promedio": 141.84,
+    "variacion_pct": 5.8
    }
   },
   {
@@ -1859,28 +2080,28 @@
    "cultivo_id": "mango",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica (17 kg)",
    "kg": 17.0,
-   "minimo": 17000.0,
-   "maximo": 18000.0,
-   "moda": 17000.0,
-   "promedio": 17444.44,
-   "precio_kg": 1026.14,
+   "minimo": 16000.0,
+   "maximo": 20000.0,
+   "moda": 18000.0,
+   "promedio": 17800.0,
+   "precio_kg": 1047.06,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 17777.78,
-    "variacion_pct": -1.9
+    "fecha": "2026-12-15",
+    "promedio": 17444.44,
+    "variacion_pct": 2.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 19428.57,
-    "variacion_pct": -10.2
+    "fecha": "2026-12-09",
+    "promedio": 19111.11,
+    "variacion_pct": -6.9
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 20484.54,
-    "variacion_pct": -14.8
+    "boletines": 22,
+    "promedio": 20346.36,
+    "variacion_pct": -12.5
    }
   },
   {
@@ -1890,28 +2111,28 @@
    "cultivo_id": "mango",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica (17 kg)",
    "kg": 17.0,
-   "minimo": 12000.0,
+   "minimo": 10000.0,
    "maximo": 14000.0,
-   "moda": 13000.0,
-   "promedio": 13000.0,
-   "precio_kg": 764.71,
+   "moda": 12000.0,
+   "promedio": 12285.71,
+   "precio_kg": 722.69,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 12000.0,
-    "variacion_pct": 8.3
+    "fecha": "2026-12-15",
+    "promedio": 13000.0,
+    "variacion_pct": -5.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 12800.0,
-    "variacion_pct": 1.6
+    "fecha": "2026-12-09",
+    "promedio": 12600.0,
+    "variacion_pct": -2.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 13188.4,
-    "variacion_pct": -1.4
+    "boletines": 22,
+    "promedio": 13179.83,
+    "variacion_pct": -6.8
    }
   },
   {
@@ -1921,24 +2142,24 @@
    "cultivo_id": "manzana",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (80-100 und)",
    "kg": null,
    "minimo": 24000.0,
    "maximo": 25000.0,
-   "moda": 25000.0,
-   "promedio": 24571.43,
+   "moda": 24000.0,
+   "promedio": 24400.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-09",
     "promedio": 24571.43,
-    "variacion_pct": 0.0
+    "variacion_pct": -0.7
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 24464.28,
-    "variacion_pct": 0.4
+    "boletines": 5,
+    "promedio": 24485.71,
+    "variacion_pct": -0.4
    }
   },
   {
@@ -1948,24 +2169,24 @@
    "cultivo_id": "manzana",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (150-198 und)",
    "kg": null,
    "minimo": 18000.0,
    "maximo": 20000.0,
    "moda": 20000.0,
-   "promedio": 19428.57,
+   "promedio": 19200.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 19250.0,
-    "variacion_pct": 0.9
+    "fecha": "2026-12-09",
+    "promedio": 19428.57,
+    "variacion_pct": -1.2
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 19348.22,
-    "variacion_pct": 0.4
+    "boletines": 5,
+    "promedio": 19364.29,
+    "variacion_pct": -0.8
    }
   },
   {
@@ -1975,7 +2196,7 @@
    "cultivo_id": "manzana",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (80-100 und)",
    "kg": null,
    "minimo": 28000.0,
@@ -1984,12 +2205,16 @@
    "promedio": 28250.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 27750.0,
-    "variacion_pct": 1.8
+    "fecha": "2026-12-09",
+    "promedio": 28250.0,
+    "variacion_pct": 0.0
    },
    "vs_semana": null,
-   "vs_promedio": null
+   "vs_promedio": {
+    "boletines": 3,
+    "promedio": 27777.78,
+    "variacion_pct": 1.7
+   }
   },
   {
    "id": "manzana-roja",
@@ -1998,24 +2223,24 @@
    "cultivo_id": "manzana",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (80-100 und)",
    "kg": null,
    "minimo": 24000.0,
-   "maximo": 26000.0,
-   "moda": 24000.0,
-   "promedio": 24857.14,
+   "maximo": 25000.0,
+   "moda": 25000.0,
+   "promedio": 24625.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 24428.57,
-    "variacion_pct": 1.8
+    "fecha": "2026-12-09",
+    "promedio": 24857.14,
+    "variacion_pct": -0.9
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 25629.36,
-    "variacion_pct": -3.0
+    "boletines": 5,
+    "promedio": 25474.92,
+    "variacion_pct": -3.3
    }
   },
   {
@@ -2025,24 +2250,24 @@
    "cultivo_id": "manzana",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (80-100 und)",
    "kg": null,
    "minimo": 25000.0,
    "maximo": 26000.0,
    "moda": 26000.0,
-   "promedio": 25750.0,
+   "promedio": 25555.56,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 25555.56,
-    "variacion_pct": 0.8
+    "fecha": "2026-12-09",
+    "promedio": 25750.0,
+    "variacion_pct": -0.8
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 25638.89,
-    "variacion_pct": 0.4
+    "boletines": 5,
+    "promedio": 25661.11,
+    "variacion_pct": -0.4
    }
   },
   {
@@ -2073,57 +2298,34 @@
    }
   },
   {
-   "id": "melocoton",
-   "nombre": "Melocotón",
-   "cultivo": "Melocotón",
-   "cultivo_id": "melocoton",
-   "categoria": "fruta importada",
-   "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
-   "unidad": "Kilo",
-   "kg": 1.0,
-   "minimo": 2700.0,
-   "maximo": 3000.0,
-   "moda": 3000.0,
-   "promedio": 2925.0,
-   "precio_kg": 2925.0,
-   "vs_anterior": {
-    "fecha": "2026-10-21",
-    "promedio": 3200.0,
-    "variacion_pct": -8.6
-   },
-   "vs_semana": null,
-   "vs_promedio": null
-  },
-  {
    "id": "melon-cantaloupe",
    "nombre": "Melón Cantaloupe",
    "cultivo": "Melón",
    "cultivo_id": "melon",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 650.0,
+   "minimo": 700.0,
    "maximo": 800.0,
-   "moda": 700.0,
-   "promedio": 712.5,
-   "precio_kg": 712.5,
+   "moda": 800.0,
+   "promedio": 755.56,
+   "precio_kg": 755.56,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 862.5,
-    "variacion_pct": -17.4
+    "fecha": "2026-12-15",
+    "promedio": 712.5,
+    "variacion_pct": 6.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 921.43,
-    "variacion_pct": -22.7
+    "fecha": "2026-12-09",
+    "promedio": 900.0,
+    "variacion_pct": -16.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 852.95,
-    "variacion_pct": -16.5
+    "boletines": 22,
+    "promedio": 846.57,
+    "variacion_pct": -10.8
    }
   },
   {
@@ -2187,24 +2389,24 @@
    "cultivo_id": "naranja",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 1400.0,
+   "minimo": 1300.0,
    "maximo": 1500.0,
    "moda": 1500.0,
-   "promedio": 1485.71,
-   "precio_kg": 1485.71,
+   "promedio": 1433.33,
+   "precio_kg": 1433.33,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 1516.67,
-    "variacion_pct": -2.0
+    "fecha": "2026-12-09",
+    "promedio": 1485.71,
+    "variacion_pct": -3.5
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 1518.01,
-    "variacion_pct": -2.1
+    "boletines": 5,
+    "promedio": 1511.55,
+    "variacion_pct": -5.2
    }
   },
   {
@@ -2214,52 +2416,29 @@
    "cultivo_id": "naranja",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 100.0,
    "maximo": 120.0,
    "moda": 120.0,
-   "promedio": 115.56,
+   "promedio": 112.5,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 107.86,
-    "variacion_pct": 7.1
+    "fecha": "2026-12-15",
+    "promedio": 115.56,
+    "variacion_pct": -2.6
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 114.55,
-    "variacion_pct": 0.9
+    "fecha": "2026-12-09",
+    "promedio": 110.67,
+    "variacion_pct": 1.7
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 111.83,
-    "variacion_pct": 3.3
+    "boletines": 22,
+    "promedio": 112.0,
+    "variacion_pct": 0.4
    }
-  },
-  {
-   "id": "nectarina",
-   "nombre": "Nectarina",
-   "cultivo": "Nectarina",
-   "cultivo_id": "nectarina",
-   "categoria": "fruta importada",
-   "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
-   "unidad": "Kilo",
-   "kg": 1.0,
-   "minimo": 2700.0,
-   "maximo": 3000.0,
-   "moda": 3000.0,
-   "promedio": 2880.0,
-   "precio_kg": 2880.0,
-   "vs_anterior": {
-    "fecha": "2026-09-30",
-    "promedio": 2540.0,
-    "variacion_pct": 13.4
-   },
-   "vs_semana": null,
-   "vs_promedio": null
   },
   {
    "id": "oregano",
@@ -2322,28 +2501,28 @@
    "cultivo_id": "papa",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Malla (45 kg)",
    "kg": 45.0,
    "minimo": 28000.0,
-   "maximo": 33000.0,
+   "maximo": 32000.0,
    "moda": 30000.0,
-   "promedio": 30666.67,
-   "precio_kg": 681.48,
+   "promedio": 29500.0,
+   "precio_kg": 655.56,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 29906.25,
-    "variacion_pct": 2.5
+    "fecha": "2026-12-15",
+    "promedio": 30666.67,
+    "variacion_pct": -3.8
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 33040.0,
-    "variacion_pct": -7.2
+    "fecha": "2026-12-09",
+    "promedio": 32040.0,
+    "variacion_pct": -7.9
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 26451.03,
-    "variacion_pct": 15.9
+    "boletines": 22,
+    "promedio": 26642.65,
+    "variacion_pct": 10.7
    }
   },
   {
@@ -2353,28 +2532,90 @@
    "cultivo_id": "papa",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Malla (45 kg)",
    "kg": 45.0,
    "minimo": 30000.0,
    "maximo": 35000.0,
    "moda": 32000.0,
-   "promedio": 32900.0,
-   "precio_kg": 731.11,
+   "promedio": 32076.92,
+   "precio_kg": 712.82,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 32041.67,
-    "variacion_pct": 2.7
+    "fecha": "2026-12-15",
+    "promedio": 32900.0,
+    "variacion_pct": -2.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 36176.47,
-    "variacion_pct": -9.1
+    "fecha": "2026-12-09",
+    "promedio": 34363.64,
+    "variacion_pct": -6.7
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 29222.99,
-    "variacion_pct": 12.6
+    "boletines": 22,
+    "promedio": 29390.13,
+    "variacion_pct": 9.1
+   }
+  },
+  {
+   "id": "papa-semilla",
+   "nombre": "Papa semilla",
+   "cultivo": "Papa",
+   "cultivo_id": "papa",
+   "categoria": "raíz y tubérculo",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Malla (45 kg)",
+   "kg": 45.0,
+   "minimo": 10000.0,
+   "maximo": 14000.0,
+   "moda": 10000.0,
+   "promedio": 10857.14,
+   "precio_kg": 241.27,
+   "vs_anterior": {
+    "fecha": "2026-12-14",
+    "promedio": 12076.92,
+    "variacion_pct": -10.1
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 13857.14,
+    "variacion_pct": -21.6
+   },
+   "vs_promedio": {
+    "boletines": 13,
+    "promedio": 11253.43,
+    "variacion_pct": -3.5
+   }
+  },
+  {
+   "id": "papa-semillon",
+   "nombre": "Papa semillón",
+   "cultivo": "Papa",
+   "cultivo_id": "papa",
+   "categoria": "raíz y tubérculo",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Malla (45 kg)",
+   "kg": 45.0,
+   "minimo": 10000.0,
+   "maximo": 14000.0,
+   "moda": 10000.0,
+   "promedio": 10812.5,
+   "precio_kg": 240.28,
+   "vs_anterior": {
+    "fecha": "2026-12-14",
+    "promedio": 12136.36,
+    "variacion_pct": -10.9
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 13818.18,
+    "variacion_pct": -21.8
+   },
+   "vs_promedio": {
+    "boletines": 13,
+    "promedio": 11261.65,
+    "variacion_pct": -4.0
    }
   },
   {
@@ -2384,28 +2625,28 @@
    "cultivo_id": "papaya",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 650.0,
-   "maximo": 750.0,
-   "moda": 700.0,
-   "promedio": 708.33,
-   "precio_kg": 708.33,
+   "minimo": 700.0,
+   "maximo": 800.0,
+   "moda": 750.0,
+   "promedio": 737.5,
+   "precio_kg": 737.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 669.23,
-    "variacion_pct": 5.8
+    "fecha": "2026-12-15",
+    "promedio": 708.33,
+    "variacion_pct": 4.1
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 672.22,
-    "variacion_pct": 5.4
+    "fecha": "2026-12-09",
+    "promedio": 741.67,
+    "variacion_pct": -0.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 782.05,
-    "variacion_pct": -9.4
+    "boletines": 22,
+    "promedio": 778.7,
+    "variacion_pct": -5.3
    }
   },
   {
@@ -2415,55 +2656,28 @@
    "cultivo_id": "pepino",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 300.0,
+   "minimo": 350.0,
    "maximo": 400.0,
    "moda": 350.0,
-   "promedio": 347.37,
-   "precio_kg": 347.37,
+   "promedio": 366.67,
+   "precio_kg": 366.67,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 310.71,
-    "variacion_pct": 11.8
+    "fecha": "2026-12-15",
+    "promedio": 347.37,
+    "variacion_pct": 5.6
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 354.17,
-    "variacion_pct": -1.9
+    "fecha": "2026-12-09",
+    "promedio": 365.63,
+    "variacion_pct": 0.3
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 310.83,
-    "variacion_pct": 11.8
-   }
-  },
-  {
-   "id": "pera-de-argentina",
-   "nombre": "Pera de Argentina",
-   "cultivo": "Pera",
-   "cultivo_id": "pera",
-   "categoria": "fruta importada",
-   "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
-   "unidad": "Caja (80-100 und)",
-   "kg": null,
-   "minimo": 26000.0,
-   "maximo": 27000.0,
-   "moda": 26000.0,
-   "promedio": 26400.0,
-   "precio_kg": null,
-   "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 25600.0,
-    "variacion_pct": 3.1
-   },
-   "vs_semana": null,
-   "vs_promedio": {
-    "boletines": 4,
-    "promedio": 25684.53,
-    "variacion_pct": 2.8
+    "boletines": 22,
+    "promedio": 312.49,
+    "variacion_pct": 17.3
    }
   },
   {
@@ -2500,28 +2714,28 @@
    "cultivo_id": "pina",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 1000.0,
-   "maximo": 1200.0,
+   "maximo": 1100.0,
    "moda": 1000.0,
-   "promedio": 1033.33,
+   "promedio": 1020.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1080.0,
-    "variacion_pct": -4.3
+    "fecha": "2026-12-15",
+    "promedio": 1033.33,
+    "variacion_pct": -1.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1075.0,
-    "variacion_pct": -3.9
+    "fecha": "2026-12-09",
+    "promedio": 1077.78,
+    "variacion_pct": -5.4
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1063.72,
-    "variacion_pct": -2.9
+    "boletines": 22,
+    "promedio": 1062.34,
+    "variacion_pct": -4.0
    }
   },
   {
@@ -2531,28 +2745,28 @@
    "cultivo_id": "pina",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 800.0,
    "maximo": 900.0,
    "moda": 800.0,
-   "promedio": 828.57,
+   "promedio": 820.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 830.0,
-    "variacion_pct": -0.2
+    "fecha": "2026-12-15",
+    "promedio": 828.57,
+    "variacion_pct": -1.0
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 821.43,
-    "variacion_pct": 0.9
+    "fecha": "2026-12-09",
+    "promedio": 810.0,
+    "variacion_pct": 1.2
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 836.21,
-    "variacion_pct": -0.9
+    "boletines": 22,
+    "promedio": 835.86,
+    "variacion_pct": -1.9
    }
   },
   {
@@ -2562,28 +2776,28 @@
    "cultivo_id": "pina",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 600.0,
    "maximo": 700.0,
-   "moda": 700.0,
-   "promedio": 657.14,
+   "moda": 600.0,
+   "promedio": 633.33,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 600.0,
-    "variacion_pct": 9.5
+    "fecha": "2026-12-15",
+    "promedio": 657.14,
+    "variacion_pct": -3.6
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 628.57,
-    "variacion_pct": 4.5
+    "fecha": "2026-12-09",
+    "promedio": 633.33,
+    "variacion_pct": 0.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 649.9,
-    "variacion_pct": 1.1
+    "boletines": 22,
+    "promedio": 650.23,
+    "variacion_pct": -2.6
    }
   },
   {
@@ -2593,28 +2807,28 @@
    "cultivo_id": "platano",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
-   "minimo": 260.0,
-   "maximo": 280.0,
+   "minimo": 280.0,
+   "maximo": 300.0,
    "moda": 280.0,
-   "promedio": 275.0,
+   "promedio": 288.0,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 284.17,
-    "variacion_pct": -3.2
+    "fecha": "2026-12-15",
+    "promedio": 275.0,
+    "variacion_pct": 4.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 276.0,
-    "variacion_pct": -0.4
+    "fecha": "2026-12-09",
+    "promedio": 266.0,
+    "variacion_pct": 8.3
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 250.53,
-    "variacion_pct": 9.8
+    "boletines": 22,
+    "promedio": 251.64,
+    "variacion_pct": 14.4
    }
   },
   {
@@ -2624,28 +2838,28 @@
    "cultivo_id": "platano",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 200.0,
-   "maximo": 220.0,
+   "maximo": 230.0,
    "moda": 220.0,
-   "promedio": 212.0,
+   "promedio": 213.75,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 207.0,
-    "variacion_pct": 2.4
+    "fecha": "2026-12-15",
+    "promedio": 212.0,
+    "variacion_pct": 0.8
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 208.57,
-    "variacion_pct": 1.6
+    "fecha": "2026-12-09",
+    "promedio": 198.89,
+    "variacion_pct": 7.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 196.56,
-    "variacion_pct": 7.9
+    "boletines": 22,
+    "promedio": 197.26,
+    "variacion_pct": 8.4
    }
   },
   {
@@ -2709,28 +2923,28 @@
    "cultivo_id": "remolacha",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Unidad",
    "kg": null,
    "minimo": 350.0,
    "maximo": 500.0,
    "moda": 400.0,
-   "promedio": 405.88,
+   "promedio": 414.81,
    "precio_kg": null,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 419.23,
-    "variacion_pct": -3.2
+    "fecha": "2026-12-15",
+    "promedio": 405.88,
+    "variacion_pct": 2.2
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 428.79,
-    "variacion_pct": -5.3
+    "fecha": "2026-12-09",
+    "promedio": 425.0,
+    "variacion_pct": -2.4
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 419.59,
-    "variacion_pct": -3.3
+    "boletines": 22,
+    "promedio": 418.97,
+    "variacion_pct": -1.0
    }
   },
   {
@@ -2740,28 +2954,28 @@
    "cultivo_id": "repollo",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1500.0,
-   "maximo": 1800.0,
+   "maximo": 1600.0,
    "moda": 1500.0,
-   "promedio": 1583.33,
-   "precio_kg": 1583.33,
+   "promedio": 1512.5,
+   "precio_kg": 1512.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1525.0,
-    "variacion_pct": 3.8
+    "fecha": "2026-12-15",
+    "promedio": 1583.33,
+    "variacion_pct": -4.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1711.76,
-    "variacion_pct": -7.5
+    "fecha": "2026-12-09",
+    "promedio": 1700.0,
+    "variacion_pct": -11.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1804.08,
-    "variacion_pct": -12.2
+    "boletines": 22,
+    "promedio": 1794.05,
+    "variacion_pct": -15.7
    }
   },
   {
@@ -2771,28 +2985,28 @@
    "cultivo_id": "repollo",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 400.0,
-   "maximo": 600.0,
-   "moda": 500.0,
-   "promedio": 495.24,
-   "precio_kg": 495.24,
+   "maximo": 500.0,
+   "moda": 400.0,
+   "promedio": 446.0,
+   "precio_kg": 446.0,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 517.65,
-    "variacion_pct": -4.3
+    "fecha": "2026-12-15",
+    "promedio": 495.24,
+    "variacion_pct": -9.9
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 535.0,
-    "variacion_pct": -7.4
+    "fecha": "2026-12-09",
+    "promedio": 540.63,
+    "variacion_pct": -17.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 568.3,
-    "variacion_pct": -12.9
+    "boletines": 22,
+    "promedio": 564.98,
+    "variacion_pct": -21.1
    }
   },
   {
@@ -2856,28 +3070,28 @@
    "cultivo_id": "sandia",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 500.0,
-   "maximo": 550.0,
-   "moda": 500.0,
-   "promedio": 514.29,
-   "precio_kg": 514.29,
+   "minimo": 600.0,
+   "maximo": 700.0,
+   "moda": 650.0,
+   "promedio": 662.5,
+   "precio_kg": 662.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 633.33,
-    "variacion_pct": -18.8
+    "fecha": "2026-12-15",
+    "promedio": 514.29,
+    "variacion_pct": 28.8
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 591.67,
-    "variacion_pct": -13.1
+    "fecha": "2026-12-09",
+    "promedio": 645.45,
+    "variacion_pct": 2.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 639.35,
-    "variacion_pct": -19.6
+    "boletines": 22,
+    "promedio": 633.67,
+    "variacion_pct": 4.5
    }
   },
   {
@@ -2887,28 +3101,28 @@
    "cultivo_id": "sandia",
    "categoria": "fruta",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 350.0,
    "maximo": 450.0,
-   "moda": 350.0,
-   "promedio": 375.0,
-   "precio_kg": 375.0,
+   "moda": 400.0,
+   "promedio": 387.5,
+   "precio_kg": 387.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 442.31,
-    "variacion_pct": -15.2
+    "fecha": "2026-12-15",
+    "promedio": 375.0,
+    "variacion_pct": 3.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 414.29,
-    "variacion_pct": -9.5
+    "fecha": "2026-12-09",
+    "promedio": 416.67,
+    "variacion_pct": -7.0
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 450.08,
-    "variacion_pct": -16.7
+    "boletines": 22,
+    "promedio": 446.67,
+    "variacion_pct": -13.2
    }
   },
   {
@@ -2945,27 +3159,27 @@
    "cultivo_id": "tiquisque",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 1800.0,
    "maximo": 2000.0,
    "moda": 1800.0,
-   "promedio": 1888.89,
-   "precio_kg": 1888.89,
+   "promedio": 1885.71,
+   "precio_kg": 1885.71,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 1875.0,
-    "variacion_pct": 0.7
+    "fecha": "2026-12-15",
+    "promedio": 1888.89,
+    "variacion_pct": -0.2
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 1914.29,
+    "fecha": "2026-12-09",
+    "promedio": 1911.11,
     "variacion_pct": -1.3
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 1999.73,
+    "boletines": 22,
+    "promedio": 1994.69,
     "variacion_pct": -5.5
    }
   },
@@ -3003,28 +3217,28 @@
    "cultivo_id": "tomate",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica (18 kg)",
    "kg": 18.0,
    "minimo": 10000.0,
    "maximo": 11000.0,
-   "moda": 10000.0,
-   "promedio": 10461.54,
-   "precio_kg": 581.2,
+   "moda": 11000.0,
+   "promedio": 10714.29,
+   "precio_kg": 595.24,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 10333.33,
-    "variacion_pct": 1.2
+    "fecha": "2026-12-15",
+    "promedio": 10461.54,
+    "variacion_pct": 2.4
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 17428.57,
-    "variacion_pct": -40.0
+    "fecha": "2026-12-09",
+    "promedio": 17727.27,
+    "variacion_pct": -39.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 17079.92,
-    "variacion_pct": -38.7
+    "boletines": 22,
+    "promedio": 16779.09,
+    "variacion_pct": -36.1
    }
   },
   {
@@ -3034,27 +3248,27 @@
    "cultivo_id": "tomate",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica (18 kg)",
    "kg": 18.0,
    "minimo": 9000.0,
    "maximo": 10000.0,
    "moda": 9000.0,
-   "promedio": 9466.67,
-   "precio_kg": 525.93,
+   "promedio": 9285.71,
+   "precio_kg": 515.87,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 9411.76,
-    "variacion_pct": 0.6
+    "fecha": "2026-12-15",
+    "promedio": 9466.67,
+    "variacion_pct": -1.9
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 16428.57,
-    "variacion_pct": -42.4
+    "fecha": "2026-12-09",
+    "promedio": 16636.36,
+    "variacion_pct": -44.2
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 15691.66,
+    "boletines": 22,
+    "promedio": 15408.71,
     "variacion_pct": -39.7
    }
   },
@@ -3065,28 +3279,28 @@
    "cultivo_id": "tomate",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja plástica (18 kg)",
    "kg": 18.0,
    "minimo": 7000.0,
    "maximo": 8000.0,
-   "moda": 7000.0,
-   "promedio": 7428.57,
-   "precio_kg": 412.7,
+   "moda": 8000.0,
+   "promedio": 7750.0,
+   "precio_kg": 430.56,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 7473.68,
-    "variacion_pct": -0.6
+    "fecha": "2026-12-15",
+    "promedio": 7428.57,
+    "variacion_pct": 4.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 14333.33,
-    "variacion_pct": -48.2
+    "fecha": "2026-12-09",
+    "promedio": 14583.33,
+    "variacion_pct": -46.9
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 13748.96,
-    "variacion_pct": -46.0
+    "boletines": 22,
+    "promedio": 13461.67,
+    "variacion_pct": -42.4
    }
   },
   {
@@ -3123,24 +3337,24 @@
    "cultivo_id": "uva",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (8.2 kg)",
    "kg": 8.2,
-   "minimo": 17000.0,
-   "maximo": 20000.0,
-   "moda": 20000.0,
-   "promedio": 18800.0,
-   "precio_kg": 2292.68,
+   "minimo": 16000.0,
+   "maximo": 18000.0,
+   "moda": 18000.0,
+   "promedio": 17333.33,
+   "precio_kg": 2113.82,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 18750.0,
-    "variacion_pct": 0.3
+    "fecha": "2026-12-09",
+    "promedio": 18800.0,
+    "variacion_pct": -7.8
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 19230.36,
-    "variacion_pct": -2.2
+    "boletines": 5,
+    "promedio": 19144.29,
+    "variacion_pct": -9.5
    }
   },
   {
@@ -3150,24 +3364,24 @@
    "cultivo_id": "uva",
    "categoria": "fruta importada",
    "fuente": "fruta",
-   "fecha_boletin": "2026-12-09",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Caja (8.2 kg)",
    "kg": 8.2,
-   "minimo": 27000.0,
+   "minimo": 26000.0,
    "maximo": 28000.0,
    "moda": 28000.0,
-   "promedio": 27800.0,
-   "precio_kg": 3390.24,
+   "promedio": 27142.86,
+   "precio_kg": 3310.1,
    "vs_anterior": {
-    "fecha": "2026-12-02",
-    "promedio": 27857.14,
-    "variacion_pct": -0.2
+    "fecha": "2026-12-09",
+    "promedio": 27800.0,
+    "variacion_pct": -2.4
    },
    "vs_semana": null,
    "vs_promedio": {
-    "boletines": 4,
-    "promedio": 27803.57,
-    "variacion_pct": -0.0
+    "boletines": 5,
+    "promedio": 27802.86,
+    "variacion_pct": -2.4
    }
   },
   {
@@ -3177,28 +3391,28 @@
    "cultivo_id": "vainica",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
-   "minimo": 400.0,
-   "maximo": 600.0,
-   "moda": 500.0,
-   "promedio": 509.09,
-   "precio_kg": 509.09,
+   "minimo": 500.0,
+   "maximo": 700.0,
+   "moda": 600.0,
+   "promedio": 594.12,
+   "precio_kg": 594.12,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 476.47,
-    "variacion_pct": 6.8
+    "fecha": "2026-12-15",
+    "promedio": 509.09,
+    "variacion_pct": 16.7
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 746.15,
-    "variacion_pct": -31.8
+    "fecha": "2026-12-09",
+    "promedio": 727.78,
+    "variacion_pct": -18.4
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 616.77,
-    "variacion_pct": -17.5
+    "boletines": 22,
+    "promedio": 611.88,
+    "variacion_pct": -2.9
    }
   },
   {
@@ -3235,28 +3449,28 @@
    "cultivo_id": "yuca",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 300.0,
    "maximo": 350.0,
    "moda": 300.0,
-   "promedio": 311.11,
-   "precio_kg": 311.11,
+   "promedio": 308.33,
+   "precio_kg": 308.33,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 318.75,
-    "variacion_pct": -2.4
+    "fecha": "2026-12-15",
+    "promedio": 311.11,
+    "variacion_pct": -0.9
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "promedio": 330.0,
-    "variacion_pct": -5.7
+    "variacion_pct": -6.6
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 322.82,
-    "variacion_pct": -3.6
+    "boletines": 22,
+    "promedio": 322.29,
+    "variacion_pct": -4.3
    }
   },
   {
@@ -3293,28 +3507,28 @@
    "cultivo_id": "zanahoria",
    "categoria": "hortaliza",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Malla (45 kg)",
    "kg": 45.0,
-   "minimo": 28000.0,
+   "minimo": 27000.0,
    "maximo": 32000.0,
    "moda": 30000.0,
-   "promedio": 29500.0,
-   "precio_kg": 655.56,
+   "promedio": 29047.62,
+   "precio_kg": 645.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 31419.35,
-    "variacion_pct": -6.1
+    "fecha": "2026-12-15",
+    "promedio": 29500.0,
+    "variacion_pct": -1.5
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 34107.14,
+    "fecha": "2026-12-09",
+    "promedio": 33592.59,
     "variacion_pct": -13.5
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 35426.88,
-    "variacion_pct": -16.7
+    "boletines": 22,
+    "promedio": 35157.48,
+    "variacion_pct": -17.4
    }
   },
   {
@@ -3342,6 +3556,37 @@
     "boletines": 4,
     "promedio": 1018.45,
     "variacion_pct": -1.8
+   }
+  },
+  {
+   "id": "zucchini",
+   "nombre": "Zucchini",
+   "cultivo": "Zucchini",
+   "cultivo_id": "zucchini",
+   "categoria": "hortaliza",
+   "fuente": "diario",
+   "fecha_boletin": "2026-12-16",
+   "unidad": "Unidad",
+   "kg": null,
+   "minimo": 500.0,
+   "maximo": 600.0,
+   "moda": 500.0,
+   "promedio": 545.45,
+   "precio_kg": null,
+   "vs_anterior": {
+    "fecha": "2026-12-14",
+    "promedio": 516.67,
+    "variacion_pct": 5.6
+   },
+   "vs_semana": {
+    "fecha": "2026-12-09",
+    "promedio": 432.14,
+    "variacion_pct": 26.2
+   },
+   "vs_promedio": {
+    "boletines": 13,
+    "promedio": 313.63,
+    "variacion_pct": 73.9
    }
   },
   {
@@ -3378,28 +3623,28 @@
    "cultivo_id": "nampi",
    "categoria": "raíz y tubérculo",
    "fuente": "diario",
-   "fecha_boletin": "2026-12-15",
+   "fecha_boletin": "2026-12-16",
    "unidad": "Kilo",
    "kg": 1.0,
    "minimo": 800.0,
    "maximo": 1000.0,
    "moda": 1000.0,
-   "promedio": 910.0,
-   "precio_kg": 910.0,
+   "promedio": 912.5,
+   "precio_kg": 912.5,
    "vs_anterior": {
-    "fecha": "2026-12-14",
-    "promedio": 942.86,
-    "variacion_pct": -3.5
+    "fecha": "2026-12-15",
+    "promedio": 910.0,
+    "variacion_pct": 0.3
    },
    "vs_semana": {
-    "fecha": "2026-12-08",
-    "promedio": 950.0,
-    "variacion_pct": -4.2
+    "fecha": "2026-12-09",
+    "promedio": 933.33,
+    "variacion_pct": -2.2
    },
    "vs_promedio": {
-    "boletines": 21,
-    "promedio": 917.21,
-    "variacion_pct": -0.8
+    "boletines": 22,
+    "promedio": 916.88,
+    "variacion_pct": -0.5
    }
   }
  ]
