@@ -206,5 +206,18 @@
   "rechazados": 0,
   "formato_numerico": "1,000.00",
   "error": null
+ },
+ {
+  "fecha": "2026-12-24",
+  "sha256": "73bf278ba6353de5e6c3d95ce6211776a6c03da705030e9aaf842a849e68c032",
+  "archivo": "archivo/aromaticos/boletines/2026/2026-12-24_73bf278ba635.pdf",
+  "nombre_original": "SIMM - Boletin Quincenal de Productos Aromaticos y Gourmet 2026-12-24.pdf",
+  "url_lista": "https://bpm.pima.go.cr/AccessDoc.aspx?Us9MxE9rVjtkQ7zuWhG1+4jm9LH81j/Oc5CAj8gl+9t3SqgwlfDXgf7VDUmHoiie",
+  "descargado_utc": "2026-12-24T22:13:02Z",
+  "estado": "fallido",
+  "registros": 0,
+  "rechazados": 0,
+  "formato_numerico": null,
+  "error": "PocosRegistros: Solo 33 registros válidos; como referencia, el boletín del 2026-12-10 tuvo 43 (umbral 80%)"
  }
 ]
