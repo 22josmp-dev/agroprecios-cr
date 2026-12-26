@@ -5,7 +5,7 @@
  "id": "mamon-chino",
  "nombre": "Mamón Chino",
  "unidad_precio": "Kilo",
- "generado_utc": "2026-12-25T22:13:19Z",
+ "generado_utc": "2026-12-26T00:36:30Z",
  "nota": "Precio mensual: tabla del índice estacional del SIMM (promedio al por mayor). Meses recientes marcados en 'meses_boletin_diario': media de la moda diaria del boletín.",
  "precio": {
   "2018": [
