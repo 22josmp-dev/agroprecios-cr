@@ -1,0 +1,177 @@
+{
+ "esquema": 1,
+ "fecha_boletin": "2026-12-30",
+ "sha256": "5c9265b7701ce99bc6283e151e14fa1d3b488f0fdb3bef2e62a11273b7aa620b",
+ "generado_utc": "2026-12-30T23:58:12Z",
+ "total": 12,
+ "rechazados": [
+  {
+   "producto": "Ayote sazón mantequilla",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "800.00",
+    "maximo": "1,000.00",
+    "moda": "800.00",
+    "promedio": "862.50"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Carambola",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "600.00",
+    "maximo": "800.00",
+    "moda": "800.00",
+    "promedio": "722.22"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Coco",
+   "unidad": "Unidad",
+   "valores": {
+    "minimo": "500.00",
+    "maximo": "500.00",
+    "moda": "500.00",
+    "promedio": "500.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Guanábana injertada",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,800.00",
+    "maximo": "2,000.00",
+    "moda": "2,000.00",
+    "promedio": "1,960.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Guayaba China/Taiwanesa",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,000.00",
+    "maximo": "1,300.00",
+    "moda": "1,200.00",
+    "promedio": "1,200.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Manga grande Tommy",
+   "unidad": "Caja plástica (17 kg)",
+   "valores": {
+    "minimo": "17,000.00",
+    "maximo": "20,000.00",
+    "moda": "18,000.00",
+    "promedio": "18,500.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 1
+  },
+  {
+   "producto": "Maracuyá",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,000.00",
+    "maximo": "1,300.00",
+    "moda": "1,000.00",
+    "promedio": "1,109.09"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  },
+  {
+   "producto": "Mora congelada",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,600.00",
+    "maximo": "1,800.00",
+    "moda": "1,800.00",
+    "promedio": "1,709.09"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  },
+  {
+   "producto": "Mora fresca",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,600.00",
+    "maximo": "1,800.00",
+    "moda": "1,800.00",
+    "promedio": "1,709.09"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  },
+  {
+   "producto": "Naranjilla",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,300.00",
+    "maximo": "1,500.00",
+    "moda": "1,500.00",
+    "promedio": "1,442.86"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  },
+  {
+   "producto": "Pipa pelada",
+   "unidad": "Unidad",
+   "valores": {
+    "minimo": "350.00",
+    "maximo": "350.00",
+    "moda": "350.00",
+    "promedio": "350.00"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  },
+  {
+   "producto": "Tamarindo",
+   "unidad": "Kilo",
+   "valores": {
+    "minimo": "1,800.00",
+    "maximo": "2,000.00",
+    "moda": "1,800.00",
+    "promedio": "1,822.22"
+   },
+   "motivos": [
+    "producto no reconocido en el catálogo"
+   ],
+   "pagina": 2
+  }
+ ]
+}

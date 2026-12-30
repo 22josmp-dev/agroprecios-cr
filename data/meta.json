@@ -3,14 +3,14 @@
  "fuente": "PIMA – SIMM",
  "datos_de_ejemplo": false,
  "estado": "ok",
- "mensaje": "Sin boletines nuevos; los datos están al día.",
- "ultimo_intento_utc": "2026-12-30T03:44:41Z",
- "ultima_actualizacion_exitosa_utc": "2026-12-30T03:44:41Z",
- "fecha_boletin": "2026-12-29",
- "registros": 50,
- "rechazados": 1,
- "sha256": "0a65784f4fb116fda5a3ad0a1149fb9bfb6550f510b979d93483dfeb2aa715b9",
- "dias_con_datos": 76,
+ "mensaje": "Boletines nuevos: 2026-12-30",
+ "ultimo_intento_utc": "2026-12-30T23:58:12Z",
+ "ultima_actualizacion_exitosa_utc": "2026-12-30T23:58:12Z",
+ "fecha_boletin": "2026-12-30",
+ "registros": 61,
+ "rechazados": 12,
+ "sha256": "5c9265b7701ce99bc6283e151e14fa1d3b488f0fdb3bef2e62a11273b7aa620b",
+ "dias_con_datos": 77,
  "meses_precios": [
   "2026-09",
   "2026-10",
@@ -18,11 +18,6 @@
   "2026-12"
  ],
  "historial": [
-  {
-   "utc": "2026-12-20T20:46:43Z",
-   "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día."
-  },
   {
    "utc": "2026-12-20T23:52:38Z",
    "estado": "ok",
@@ -167,6 +162,11 @@
    "utc": "2026-12-30T03:44:41Z",
    "estado": "ok",
    "mensaje": "Sin boletines nuevos; los datos están al día."
+  },
+  {
+   "utc": "2026-12-30T23:58:12Z",
+   "estado": "ok",
+   "mensaje": "Boletines nuevos: 2026-12-30"
   }
  ],
  "fuentes": {
@@ -174,13 +174,13 @@
    "nombre": "Fruta importada",
    "frecuencia": "semanal",
    "estado": "ok",
-   "mensaje": "Sin boletines nuevos; los datos están al día.",
-   "ultimo_intento_utc": "2026-12-30T03:44:52Z",
-   "ultima_actualizacion_exitosa_utc": "2026-12-30T03:44:52Z",
-   "fecha_boletin": "2026-12-23",
-   "registros": 20,
+   "mensaje": "Boletines nuevos: 2026-12-30",
+   "ultimo_intento_utc": "2026-12-30T23:58:25Z",
+   "ultima_actualizacion_exitosa_utc": "2026-12-30T23:58:25Z",
+   "fecha_boletin": "2026-12-30",
+   "registros": 22,
    "rechazados": 1,
-   "boletines_con_datos": 22,
+   "boletines_con_datos": 23,
    "meses_precios": [
     "2026-07",
     "2026-08",
@@ -197,7 +197,7 @@
    "frecuencia": "quincenal",
    "estado": "error",
    "mensaje": "2026-12-24: Solo 33 registros válidos; como referencia, el boletín del 2026-12-10 tuvo 43 (umbral 80%)",
-   "ultimo_intento_utc": "2026-12-30T03:45:00Z",
+   "ultimo_intento_utc": "2026-12-30T23:58:34Z",
    "ultima_actualizacion_exitosa_utc": "2026-12-24T03:43:17Z",
    "fecha_boletin": "2026-12-10",
    "registros": 43,
